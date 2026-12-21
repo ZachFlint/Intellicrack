@@ -6,7 +6,7 @@
   "description": "Intellicrack binary analysis platform",
   "dependencies": {
     "jsonlint": "^1.6.3",
-    "markdownlint-cli2": "^0.24.0"
+    "markdownlint-cli2": "^0.25.0"
   },
   "resolutions": {
     "katex": "0.19.1",
